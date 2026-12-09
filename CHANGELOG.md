@@ -7,6 +7,11 @@ and publishes the section as the release notes. Versions follow
 [Semantic Versioning](https://semver.org/). The full rule:
 [StatusItemKit — Releases](https://github.com/nicholaspsmith/StatusItemKit#releases-every-push-is-one).
 
+## [1.26.1] - 2026-12-09
+
+- Updated StatusItemKit to 0.40.1
+- Nothing noticeable in SoundChain.
+
 ## [1.26.0] - 2026-11-10
 
 - Updated StatusItemKit to 0.40.0
